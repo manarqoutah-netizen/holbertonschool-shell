@@ -4,3 +4,4 @@ This directory contains basic shell scripts
 3-listfiles: Displays the current directory contents in a long format.
 4-listmorefiles: Displays the current directory contents, including hidden files, in a long format
 5-listfilesdigitonly: Displays directory contents in long format, including hidden files, with numeric user and group IDs..
+6-firstdirectory: Creates a directory named my_first_directory inside /tmp/.
