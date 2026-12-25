@@ -11,3 +11,4 @@
 8-James_Bond: Sets no permissions for the owner and group, and all permissions for other users.
 9-John_Doe: Sets the permissions of the file hello to 753.
 10-mirror_permissions: Sets the permissions of hello to match the permissions of olleh.
+11-directories_permissions: Adds execute permission to all users for subdirectories without changing regular files.
