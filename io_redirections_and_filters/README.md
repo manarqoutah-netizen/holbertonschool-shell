@@ -1,0 +1,7 @@
+# Shell, I/O Redirections and Filters
+
+This project covers standard input, standard output, redirections, pipes, and filters in Linux.
+
+## Tasks
+
+- 0-hello_world: Prints "Hello, World" followed by a new line.
