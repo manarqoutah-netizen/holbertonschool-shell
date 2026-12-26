@@ -15,3 +15,4 @@ This project covers standard input, standard output, redirections, pipes, and fi
 - 8-cwd_state: Saves the output of ls -la to the file ls_cwd_content.
 - 9-duplicate_last_line: Duplicates the last line of the file iacta.
 - 10-no_more_js: Deletes all regular files with a .js extension in the current directory and its subdirectories.
+- 11-directories: Counts all directories and subdirectories, including hidden ones, excluding the current and parent directories.
