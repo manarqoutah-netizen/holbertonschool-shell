@@ -21,3 +21,4 @@ This project covers standard input, standard output, redirections, pipes, and fi
 - 14-findthatword: Displays all lines containing the pattern "root" in /etc/passwd.
 - 15-countthatword: Counts the number of lines containing the pattern "bin" in /etc/passwd.
 - 16-whatsnext: Displays lines containing "root" and the three lines after each match in /etc/passwd.
+- 17-hidethisword: Displays all lines that do not contain the pattern "bin" in /etc/passwd.
