@@ -11,3 +11,4 @@
 8-true_knowledge: Prints the result of adding 128 to the value of TRUEKNOWLEDGE.
 9-divide_and_rule: Prints the result of dividing POWER by DIVIDE.
 10-love_exponent_breath: Prints the result of raising BREATH to the power of LOVE.
+11-binary_to_decimal: Converts a number from base 2 to base 10.
