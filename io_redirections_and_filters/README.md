@@ -20,3 +20,4 @@ This project covers standard input, standard output, redirections, pipes, and fi
 - 13-unique: Displays sorted words that appear exactly once in the input.
 - 14-findthatword: Displays all lines containing the pattern "root" in /etc/passwd.
 - 15-countthatword: Counts the number of lines containing the pattern "bin" in /etc/passwd.
+- 16-whatsnext: Displays lines containing "root" and the three lines after each match in /etc/passwd.
