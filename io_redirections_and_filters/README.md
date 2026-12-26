@@ -26,3 +26,4 @@ This project covers standard input, standard output, redirections, pipes, and fi
 - 19-AZ: Replaces all occurrences of A and c with Z and e respectively.
 - 20-hiago: Removes all lowercase c and uppercase C characters from the input.
 - 21-reverse: Reverses the characters of each line of input.
+- 22-users_and_homes: Displays all users and their home directories, sorted by username.
