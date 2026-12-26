@@ -11,3 +11,4 @@ This project covers standard input, standard output, redirections, pipes, and fi
 - 4-lastlines: Displays the last 10 lines of /etc/passwd.
 - 5-firstlines: Displays the first 10 lines of /etc/passwd.
 - 6-third_line: Displays the third line of the file iacta.
+- 7-file: Creates a file with a special filename containing "Best School".
