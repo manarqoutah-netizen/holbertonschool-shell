@@ -5,3 +5,4 @@ This project covers standard input, standard output, redirections, pipes, and fi
 ## Tasks
 
 - 0-hello_world: Prints "Hello, World" followed by a new line.
+- 1-confused_smiley: Displays a confused smiley.
