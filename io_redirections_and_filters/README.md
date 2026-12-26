@@ -24,3 +24,4 @@ This project covers standard input, standard output, redirections, pipes, and fi
 - 17-hidethisword: Displays all lines that do not contain the pattern "bin" in /etc/passwd.
 - 18-letteronly: Displays all lines starting with an uppercase or lowercase letter in /etc/ssh/sshd_config.
 - 19-AZ: Replaces all occurrences of A and c with Z and e respectively.
+- 20-hiago: Removes all lowercase c and uppercase C characters from the input.
