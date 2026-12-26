@@ -13,3 +13,4 @@ This project covers standard input, standard output, redirections, pipes, and fi
 - 6-third_line: Displays the third line of the file iacta.
 - 7-file: Creates a file with a special filename containing "Best School".
 - 8-cwd_state: Saves the output of ls -la to the file ls_cwd_content.
+- 9-duplicate_last_line: Duplicates the last line of the file iacta.
