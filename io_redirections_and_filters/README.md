@@ -22,3 +22,4 @@ This project covers standard input, standard output, redirections, pipes, and fi
 - 15-countthatword: Counts the number of lines containing the pattern "bin" in /etc/passwd.
 - 16-whatsnext: Displays lines containing "root" and the three lines after each match in /etc/passwd.
 - 17-hidethisword: Displays all lines that do not contain the pattern "bin" in /etc/passwd.
+- 18-letteronly: Displays all lines starting with an uppercase or lowercase letter in /etc/ssh/sshd_config.
