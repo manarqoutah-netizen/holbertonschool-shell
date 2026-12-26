@@ -19,3 +19,4 @@ This project covers standard input, standard output, redirections, pipes, and fi
 - 12-newest_files: Displays the 10 newest files in the current directory, sorted from newest to oldest.
 - 13-unique: Displays sorted words that appear exactly once in the input.
 - 14-findthatword: Displays all lines containing the pattern "root" in /etc/passwd.
+- 15-countthatword: Counts the number of lines containing the pattern "bin" in /etc/passwd.
